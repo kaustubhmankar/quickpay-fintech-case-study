@@ -1,0 +1,5 @@
+payment_method,transaction_count,total_gmv,success_count,success_rate_pct
+Card,13,52730.0,8,61.54
+NetBanking,3,15226.0,2,66.67
+UPI,9,34287.0,6,66.67
+Wallet,5,13378.0,3,60.0
